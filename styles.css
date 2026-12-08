@@ -682,6 +682,13 @@ code {
   border: 1px solid var(--border-hairline);
 }
 
+.asset-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
 .snippet-box {
   margin-top: 20px;
   border-radius: var(--radius-sm);
@@ -695,9 +702,16 @@ code {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 10px;
   padding: 10px 14px;
   background: rgba(255, 255, 255, 0.06);
   font-size: 0.82rem;
+}
+
+.snippet-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
 }
 
 .snippet-header code {
@@ -712,6 +726,11 @@ code {
 
 .snippet-header .btn-ghost:hover {
   background: rgba(255, 255, 255, 0.22);
+}
+
+.snippet-header .btn-ghost[aria-pressed="true"] {
+  background: var(--violet);
+  color: var(--indigo-deep);
 }
 
 .snippet-box pre {

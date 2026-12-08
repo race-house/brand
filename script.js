@@ -109,8 +109,40 @@
     });
   });
 
+  document.querySelectorAll(".copy-url-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const path = btn.dataset.path;
+      if (!path) return;
+      const fullUrl = new URL(path, window.location.href).href;
+      copyText(fullUrl, `Copied ${fullUrl}`);
+    });
+  });
+
   const copySnippetBtn = document.getElementById("copy-snippet-btn");
+  const toggleSnippetUrlsBtn = document.getElementById("toggle-snippet-urls");
   const snippetEl = document.getElementById("favicon-snippet");
+
+  function renderSnippet(useFullUrls) {
+    if (!snippetEl) return;
+    const prefix = useFullUrls
+      ? new URL("./", window.location.href).href.replace(/\/$/, "")
+      : "";
+    snippetEl.textContent = [
+      `<link rel="icon" href="${prefix}/favicon/favicon.ico" sizes="any">`,
+      `<link rel="icon" href="${prefix}/favicon/favicon.svg" type="image/svg+xml">`,
+      `<link rel="icon" href="${prefix}/favicon/favicon-32.png" type="image/png" sizes="32x32">`,
+      `<link rel="apple-touch-icon" href="${prefix}/favicon/apple-touch-icon.png">`,
+    ].join("\n");
+  }
+
+  if (toggleSnippetUrlsBtn && snippetEl) {
+    toggleSnippetUrlsBtn.addEventListener("click", () => {
+      const next = toggleSnippetUrlsBtn.getAttribute("aria-pressed") !== "true";
+      toggleSnippetUrlsBtn.setAttribute("aria-pressed", String(next));
+      renderSnippet(next);
+    });
+  }
+
   if (copySnippetBtn && snippetEl) {
     copySnippetBtn.addEventListener("click", () => {
       copyText(snippetEl.textContent.trim(), "Copied favicon HTML snippet");
