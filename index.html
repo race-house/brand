@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>race.house — Brand Guidelines &amp; Asset Kit</title>
+  <meta name="description" content="Official brand identity, logo marks, color palette, PNG exports, and favicons for race.house and the race-house GitHub organization.">
+
+  <link rel="icon" href="favicon/favicon.ico" sizes="any">
+  <link rel="icon" href="favicon/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="favicon/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-link" aria-label="race.house brand home">
+        <img src="logo/rh-mark-dark.svg" alt="" class="header-mark" width="28" height="22">
+        <span class="brand-name">race.house</span>
+        <span class="brand-tag">Brand Kit</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#marks">Marks</a>
+        <a href="#colors">Colors</a>
+        <a href="#assets">Exports &amp; Favicons</a>
+        <a href="#concepts">Concepts</a>
+        <a href="https://github.com/race-house/brand" class="nav-external" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Identity System</p>
+          <h1>race.house Brand Guidelines</h1>
+          <p class="lead">
+            A forward-slanted <strong>RH</strong> monogram sheltered under a crisp roof chevron.
+            Every production mark is hand-drawn vector geometry—no fonts, no raster—built to stay sharp from a 16&nbsp;px favicon to a 1024&nbsp;px avatar.
+          </p>
+          <div class="hero-actions">
+            <a href="#marks" class="btn btn-primary" id="btn-explore-marks">Explore Marks</a>
+            <a href="logo/rh-indigo.svg" download="rh-indigo.svg" class="btn btn-secondary" id="btn-download-primary">Download Primary SVG</a>
+          </div>
+          <dl class="hero-meta">
+            <div>
+              <dt>Primary Ground</dt>
+              <dd><code>#2E1A6B</code></dd>
+            </div>
+            <div>
+              <dt>Light Ground</dt>
+              <dd><code>#F5F2FA</code></dd>
+            </div>
+            <div>
+              <dt>Safe Margin</dt>
+              <dd>20% side clearance</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-stage-wrap">
+          <div class="stage-controls" role="toolbar" aria-label="Mark preview controls">
+            <div class="variant-tabs" role="tablist" aria-label="Mark variant">
+              <button type="button" class="tab-btn is-active" data-variant="indigo" role="tab" aria-selected="true" id="tab-indigo">Indigo Tile</button>
+              <button type="button" class="tab-btn" data-variant="light" role="tab" aria-selected="false" id="tab-light">Light Tile</button>
+              <button type="button" class="tab-btn" data-variant="mark-white" role="tab" aria-selected="false" id="tab-white">White Mark</button>
+              <button type="button" class="tab-btn" data-variant="mark-dark" role="tab" aria-selected="false" id="tab-dark">Dark Mark</button>
+            </div>
+            <div class="stage-toggles">
+              <button type="button" class="toggle-btn" id="toggle-circle" aria-pressed="false" title="Preview circular avatar crop">
+                Circle Crop
+              </button>
+              <button type="button" class="toggle-btn" id="toggle-guides" aria-pressed="false" title="Show 20% safe margin guides">
+                Guides
+              </button>
+            </div>
+          </div>
+
+          <div class="stage-canvas" data-variant="indigo" id="stage-canvas">
+            <div class="stage-artwork" id="stage-artwork">
+              <img src="logo/rh-indigo.svg" alt="race.house RH monogram preview" id="stage-img">
+              <div class="safe-guides" aria-hidden="true">
+                <div class="guide-box"></div>
+                <span class="guide-label">20% clear margin</span>
+              </div>
+            </div>
+          </div>
+          <p class="stage-caption" id="stage-caption">
+            <strong>rh-indigo.svg</strong> — Org avatar, app icon, and square crops. Clears circular masks (GitHub, Slack) cleanly.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="marks" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">01 / Vector Marks</p>
+          <h2>Logo &amp; Monogram System</h2>
+          <p class="section-desc">
+            Choose the tile or transparent mark suited to your surface. Never stretch, recolor outside the palette, or place the white mark on a light surface.
+          </p>
+        </div>
+
+        <div class="marks-grid">
+          <article class="mark-card">
+            <div class="mark-preview surface-indigo">
+              <img src="logo/rh-indigo.svg" alt="Indigo tile logo">
+            </div>
+            <div class="mark-body">
+              <div class="mark-title-row">
+                <h3>Indigo Tile</h3>
+                <code>logo/rh-indigo.svg</code>
+              </div>
+              <p>Org avatar, app icon, or any square crop. Includes ~20% side margin so circular crops clear the roof and feet.</p>
+              <div class="mark-actions">
+                <a href="logo/rh-indigo.svg" download="rh-indigo.svg" class="btn-sm btn-outline" id="dl-rh-indigo">Download SVG</a>
+                <button type="button" class="btn-sm btn-ghost copy-svg-btn" data-svg="logo/rh-indigo.svg" id="copy-rh-indigo">Copy SVG</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="mark-card">
+            <div class="mark-preview surface-light">
+              <img src="logo/rh-light.svg" alt="Light tile logo">
+            </div>
+            <div class="mark-body">
+              <div class="mark-title-row">
+                <h3>Light Tile</h3>
+                <code>logo/rh-light.svg</code>
+              </div>
+              <p>Light backgrounds, documentation, and print. Uses deep purple <code>#5B2A86</code> for the monogram on <code>#F5F2FA</code>.</p>
+              <div class="mark-actions">
+                <a href="logo/rh-light.svg" download="rh-light.svg" class="btn-sm btn-outline" id="dl-rh-light">Download SVG</a>
+                <button type="button" class="btn-sm btn-ghost copy-svg-btn" data-svg="logo/rh-light.svg" id="copy-rh-light">Copy SVG</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="mark-card">
+            <div class="mark-preview surface-indigo mark-tight">
+              <img src="logo/rh-mark-white.svg" alt="Transparent white mark">
+            </div>
+            <div class="mark-body">
+              <div class="mark-title-row">
+                <h3>White Mark (Transparent)</h3>
+                <code>logo/rh-mark-white.svg</code>
+              </div>
+              <p>For dark backgrounds such as site headers, dark slides, and hero banners. Tight viewBox with no outer padding.</p>
+              <div class="mark-actions">
+                <a href="logo/rh-mark-white.svg" download="rh-mark-white.svg" class="btn-sm btn-outline" id="dl-rh-mark-white">Download SVG</a>
+                <button type="button" class="btn-sm btn-ghost copy-svg-btn" data-svg="logo/rh-mark-white.svg" id="copy-rh-mark-white">Copy SVG</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="mark-card">
+            <div class="mark-preview surface-paper mark-tight">
+              <img src="logo/rh-mark-dark.svg" alt="Transparent dark mark">
+            </div>
+            <div class="mark-body">
+              <div class="mark-title-row">
+                <h3>Dark Mark (Transparent)</h3>
+                <code>logo/rh-mark-dark.svg</code>
+              </div>
+              <p>For light backgrounds when you do not want the square tile. Pairs indigo <code>#2E1A6B</code> with violet <code>#8E44EC</code>.</p>
+              <div class="mark-actions">
+                <a href="logo/rh-mark-dark.svg" download="rh-mark-dark.svg" class="btn-sm btn-outline" id="dl-rh-mark-dark">Download SVG</a>
+                <button type="button" class="btn-sm btn-ghost copy-svg-btn" data-svg="logo/rh-mark-dark.svg" id="copy-rh-mark-dark">Copy SVG</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="colors" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">02 / Color System</p>
+          <h2>Official Palette</h2>
+          <p class="section-desc">
+            Six calibrated colors across dark and light grounds. Click any swatch to copy its hex value.
+          </p>
+        </div>
+
+        <div class="colors-grid">
+          <button type="button" class="swatch-card" data-hex="#2E1A6B" id="swatch-indigo">
+            <span class="swatch-color" style="background-color: #2E1A6B;">
+              <span class="swatch-copy-hint">Copy</span>
+            </span>
+            <span class="swatch-meta">
+              <span class="swatch-name">Indigo</span>
+              <code class="swatch-hex">#2E1A6B</code>
+              <span class="swatch-role">Primary background, dark mark</span>
+              <span class="swatch-values">rgb(46, 26, 107) · hsl(255, 61%, 26%)</span>
+            </span>
+          </button>
+
+          <button type="button" class="swatch-card" data-hex="#FFFFFF" id="swatch-white">
+            <span class="swatch-color swatch-bordered" style="background-color: #FFFFFF;">
+              <span class="swatch-copy-hint swatch-hint-dark">Copy</span>
+            </span>
+            <span class="swatch-meta">
+              <span class="swatch-name">White</span>
+              <code class="swatch-hex">#FFFFFF</code>
+              <span class="swatch-role">RH on indigo, white mark</span>
+              <span class="swatch-values">rgb(255, 255, 255) · hsl(0, 0%, 100%)</span>
+            </span>
+          </button>
+
+          <button type="button" class="swatch-card" data-hex="#A66CFF" id="swatch-violet">
+            <span class="swatch-color" style="background-color: #A66CFF;">
+              <span class="swatch-copy-hint">Copy</span>
+            </span>
+            <span class="swatch-meta">
+              <span class="swatch-name">Violet</span>
+              <code class="swatch-hex">#A66CFF</code>
+              <span class="swatch-role">Roof on indigo and on the white mark</span>
+              <span class="swatch-values">rgb(166, 108, 255) · hsl(264, 100%, 71%)</span>
+            </span>
+          </button>
+
+          <button type="button" class="swatch-card" data-hex="#F5F2FA" id="swatch-light">
+            <span class="swatch-color swatch-bordered" style="background-color: #F5F2FA;">
+              <span class="swatch-copy-hint swatch-hint-dark">Copy</span>
+            </span>
+            <span class="swatch-meta">
+              <span class="swatch-name">Light Ground</span>
+              <code class="swatch-hex">#F5F2FA</code>
+              <span class="swatch-role">Light background</span>
+              <span class="swatch-values">rgb(245, 242, 250) · hsl(263, 44%, 96%)</span>
+            </span>
+          </button>
+
+          <button type="button" class="swatch-card" data-hex="#5B2A86" id="swatch-purple">
+            <span class="swatch-color" style="background-color: #5B2A86;">
+              <span class="swatch-copy-hint">Copy</span>
+            </span>
+            <span class="swatch-meta">
+              <span class="swatch-name">Purple</span>
+              <code class="swatch-hex">#5B2A86</code>
+              <span class="swatch-role">RH on the light ground</span>
+              <span class="swatch-values">rgb(91, 42, 134) · hsl(272, 52%, 35%)</span>
+            </span>
+          </button>
+
+          <button type="button" class="swatch-card" data-hex="#8E44EC" id="swatch-violet-dark">
+            <span class="swatch-color" style="background-color: #8E44EC;">
+              <span class="swatch-copy-hint">Copy</span>
+            </span>
+            <span class="swatch-meta">
+              <span class="swatch-name">Violet (Dark Roof)</span>
+              <code class="swatch-hex">#8E44EC</code>
+              <span class="swatch-role">Roof on the light ground and dark mark</span>
+              <span class="swatch-values">rgb(142, 68, 236) · hsl(266, 82%, 60%)</span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="assets" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">03 / Production Files</p>
+          <h2>PNG Exports &amp; Favicons</h2>
+          <p class="section-desc">
+            Pre-rendered raster exports and multi-size favicon assets ready for web apps, social previews, and platform avatars.
+          </p>
+        </div>
+
+        <div class="assets-layout">
+          <div class="asset-panel">
+            <h3>PNG Exports</h3>
+            <ul class="asset-list">
+              <li>
+                <div class="asset-info">
+                  <img src="png/rh-indigo-128.png" alt="rh-indigo 1024px" class="asset-thumb" width="40" height="40">
+                  <div>
+                    <strong>Indigo Tile — 1024×1024</strong>
+                    <code>png/rh-indigo-1024.png</code>
+                  </div>
+                </div>
+                <a href="png/rh-indigo-1024.png" download="rh-indigo-1024.png" class="btn-sm btn-outline">Download</a>
+              </li>
+              <li>
+                <div class="asset-info">
+                  <img src="png/rh-indigo-128.png" alt="rh-indigo 512px" class="asset-thumb" width="40" height="40">
+                  <div>
+                    <strong>Indigo Tile — 512×512</strong>
+                    <code>png/rh-indigo-512.png</code>
+                  </div>
+                </div>
+                <a href="png/rh-indigo-512.png" download="rh-indigo-512.png" class="btn-sm btn-outline">Download</a>
+              </li>
+              <li>
+                <div class="asset-info">
+                  <img src="png/rh-indigo-128.png" alt="rh-indigo 256px" class="asset-thumb" width="40" height="40">
+                  <div>
+                    <strong>Indigo Tile — 256×256</strong>
+                    <code>png/rh-indigo-256.png</code>
+                  </div>
+                </div>
+                <a href="png/rh-indigo-256.png" download="rh-indigo-256.png" class="btn-sm btn-outline">Download</a>
+              </li>
+              <li>
+                <div class="asset-info">
+                  <img src="png/rh-indigo-128.png" alt="rh-indigo 128px" class="asset-thumb" width="40" height="40">
+                  <div>
+                    <strong>Indigo Tile — 128×128</strong>
+                    <code>png/rh-indigo-128.png</code>
+                  </div>
+                </div>
+                <a href="png/rh-indigo-128.png" download="rh-indigo-128.png" class="btn-sm btn-outline">Download</a>
+              </li>
+              <li>
+                <div class="asset-info">
+                  <img src="png/rh-light-512.png" alt="rh-light 512px" class="asset-thumb asset-thumb-light" width="40" height="40">
+                  <div>
+                    <strong>Light Tile — 512×512</strong>
+                    <code>png/rh-light-512.png</code>
+                  </div>
+                </div>
+                <a href="png/rh-light-512.png" download="rh-light-512.png" class="btn-sm btn-outline">Download</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="asset-panel">
+            <h3>Favicons &amp; Web Snippet</h3>
+            <ul class="asset-list">
+              <li>
+                <div class="asset-info">
+                  <img src="favicon/favicon.svg" alt="SVG favicon" class="asset-thumb" width="40" height="40">
+                  <div>
+                    <strong>Vector Favicon</strong>
+                    <code>favicon/favicon.svg</code>
+                  </div>
+                </div>
+                <a href="favicon/favicon.svg" download="favicon.svg" class="btn-sm btn-outline">Download</a>
+              </li>
+              <li>
+                <div class="asset-info">
+                  <img src="favicon/apple-touch-icon.png" alt="Apple Touch Icon" class="asset-thumb" width="40" height="40">
+                  <div>
+                    <strong>Apple Touch Icon — 180×180</strong>
+                    <code>favicon/apple-touch-icon.png</code>
+                  </div>
+                </div>
+                <a href="favicon/apple-touch-icon.png" download="apple-touch-icon.png" class="btn-sm btn-outline">Download</a>
+              </li>
+              <li>
+                <div class="asset-info">
+                  <img src="favicon/favicon-32.png" alt="32px PNG favicon" class="asset-thumb" width="32" height="32">
+                  <div>
+                    <strong>PNG Favicon — 32×32</strong>
+                    <code>favicon/favicon-32.png</code>
+                  </div>
+                </div>
+                <a href="favicon/favicon-32.png" download="favicon-32.png" class="btn-sm btn-outline">Download</a>
+              </li>
+              <li>
+                <div class="asset-info">
+                  <img src="favicon/favicon.ico" alt="Multi-size ICO favicon" class="asset-thumb" width="32" height="32">
+                  <div>
+                    <strong>ICO Bundle — 16 / 32 / 48</strong>
+                    <code>favicon/favicon.ico</code>
+                  </div>
+                </div>
+                <a href="favicon/favicon.ico" download="favicon.ico" class="btn-sm btn-outline">Download</a>
+              </li>
+            </ul>
+
+            <div class="snippet-box">
+              <div class="snippet-header">
+                <span>HTML <code>&lt;head&gt;</code> snippet</span>
+                <button type="button" class="btn-sm btn-ghost" id="copy-snippet-btn">Copy HTML</button>
+              </div>
+              <pre><code id="favicon-snippet">&lt;link rel="icon" href="/favicon/favicon.ico" sizes="any"&gt;
+&lt;link rel="icon" href="/favicon/favicon.svg" type="image/svg+xml"&gt;
+&lt;link rel="icon" href="/favicon/favicon-32.png" type="image/png" sizes="32x32"&gt;
+&lt;link rel="apple-touch-icon" href="/favicon/apple-touch-icon.png"&gt;</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="concepts" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">04 / Archive</p>
+          <h2>Earlier Concept Studies</h2>
+          <p class="section-desc">
+            Initial AI explorations that informed the final hand-drawn vector geometry. <strong>Do not scale these JPEGs for production</strong>; always use the SVGs or PNGs above.
+          </p>
+        </div>
+
+        <div class="concepts-grid">
+          <figure class="concept-item">
+            <img src="concepts/logo-rh-indigo-violet.jpg" alt="Concept study: Indigo and Violet">
+            <figcaption><code>logo-rh-indigo-violet.jpg</code></figcaption>
+          </figure>
+          <figure class="concept-item">
+            <img src="concepts/logo-rh-light.jpg" alt="Concept study: Light ground">
+            <figcaption><code>logo-rh-light.jpg</code></figcaption>
+          </figure>
+          <figure class="concept-item">
+            <img src="concepts/logo-rh-royal-purple.jpg" alt="Concept study: Royal purple">
+            <figcaption><code>logo-rh-royal-purple.jpg</code></figcaption>
+          </figure>
+          <figure class="concept-item">
+            <img src="concepts/logo-rh-gradient.jpg" alt="Concept study: Gradient">
+            <figcaption><code>logo-rh-gradient.jpg</code></figcaption>
+          </figure>
+          <figure class="concept-item">
+            <img src="concepts/logo-rh-red.jpg" alt="Concept study: Red variation">
+            <figcaption><code>logo-rh-red.jpg</code></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="logo/rh-mark-dark.svg" alt="" width="24" height="19">
+        <span>race.house</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://race.house" target="_blank" rel="noopener noreferrer">race.house</a>
+        <a href="https://github.com/race-house" target="_blank" rel="noopener noreferrer">github.com/race-house</a>
+        <a href="https://github.com/race-house/brand" target="_blank" rel="noopener noreferrer">Source Repo</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
